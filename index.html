@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Escapa con Kinos y Marta</title>
+		<link name="css" rel="stylesheet" type="text/css" href="css.css" />
+		<meta charset="UTF-8">
+		<meta name="MobileOptimized" content="width" />
+		<meta name="HandheldFriendly" content="true" />
+		<meta name="viewport" content="initial-scale=1, width=device-width">
+		<meta name="keywords" content="HTML, CSS, JavaScript">
+		<meta name="description" content="Juego de escape para la boda de Kinos y Marta">
+		<meta name="author" content="marta3db">
+	</head>
+	<body>
+		<div id="horizontal" class="prin none">
+			<p> Este juego está pensado para dispositivos en vertical</p>
+		</div>
+		<div id="vertical" class="prin none">
+			<div id="recuerdo" class="none"><canvas id="fotografia" class="none"></canvas></div>
+			<div id="fondo" class="flex">
+				<img id="fondobasico" src="image/indexb.jpg" class="fondoindex p0">
+				<img src="image/gremlins_1.jpg" class="fondoindex none p1">
+				<img src="image/terminator.jpg" class="fondoindex none p2">
+				<img src="image/cazafantasmas.jpg" class="fondoindex none p3">
+				<img src="image/fconan.jpg" class="fondoindex none p4">
+				<img src="image/fback.jpg" class="fondoindex none p5">
+				<img src="image/matrix.jpg" class="fondoindex none p6">				
+				<img src="image/goonies.jpg" class="fondoindex none p7">
+				<img src="image/fstar.jpg" class="fondoindex none p8">
+			</div>
+			<div id="crono" class="flex">
+				<div id="cronometro">
+					<div id="reloj">
+						0:00:00
+					</div>
+				</div>
+			</div>
+			<div id="juego" class="flex">				
+				<!--Prueba 0-->
+				<div id="p0" class="flex pr">
+					<p>
+						La boda de Marta y Kinos está en peligro. Los malechores han escondido en la caja con candado que está en la mesa algo vital para que siga la fiesta. Pero no temáis, ¡los mejores héroes de películas de los 80 y 90 están dispuestos a ayudar en la búsqueda! Estos valientes guerreros y guerreras se embarcarán en una emocionante aventura para recuperar el tesoro y salvar la boda. ¿Estáis listos para uniros a ella?
+					</p>
+					<p>
+						Podéis ayudarnos de forma individual, pero trabajar en equipo es más rápido y divertido. Podéis debatir y compartir las respuestas incluso sin acabar vuestra propia prueba. Si os atascáis, tocad la interrogación para conseguir pistas.
+					</p>
+				</div>
+				<!--Prueba 1-->
+				<div id="p1" class="none">
+					<p>				
+						Gizmo nos quiere mostrar los primeros pasos del camino, acompañémosle. Cuidado, que Stripe ya se ha saltado las reglas...
+					</p>
+					<canvas id="laberinto" class="none"></canvas>
+				</div>
+				<!--Prueba 2-->
+				<div id="p2" class="none pr">
+					<p id="typewriter" class="typew"></p>
+					<p id="typewriter2" class="none typew"></p>
+				</div>
+				<!--Prueba 3-->
+				<div id="p3" class="none">
+					<p class="p3a">
+						La aventura sigue. Ahora nos toca ir de caza por las calles de Nueva York. ¿Seréis capaces de capturar a todos los fantasmas?
+					</p>
+					<p class="none p3b">
+						Kinos y Marta también han cazado algunos fantasmas. Abrid la trampa para poder seguir adelante, ¿a quién vais a llamar?
+					</p>
+					<canvas id="caza" class="none p3a"></canvas>
+					<canvas id="caza1" class="none p3b"></canvas>
+					<canvas id="caza2" class="none"></canvas>
+					<input type="hidden" id="ctrl1" class="ctr" value="0">
+					<input type="hidden" id="ctrl2" class="ctr" value="0">
+					<input type="hidden" id="ctrl3" class="ctr" value="0">
+					<input type="hidden" id="ctrl4" class="ctr" value="0">
+					<input type="hidden" id="ctrl5" class="ctr" value="0">
+					<input type="hidden" id="ctrl6" class="ctr" value="0">
+					<input type="hidden" id="ctrl7" class="ctr" value="0">
+				</div>
+				<!--Prueba 4-->
+				<div id="p4" class="none">
+					<p>
+						Estamos buscando la clave de un tesoro y nos vamos a tierras lejanas, o no tanto, y mundos de fantasía y de héroes y heroínas. En toda historia épica hay elementos que pocas veces faltan. ¿Podéis encontrar uno de ellos en estos carteles?
+					</p>
+					<canvas id="epicas" class="none"></canvas>
+				</div>
+				<!--Prueba 5-->
+				<div id="p5" class="none">
+					<p>
+						Es hora de seguir viajando. Ahora tenemos que preparar el DeLorean, encender el condensador de fluzo y programar la pantalla para ir a una fecha muy especial para Kinos y Marta. De la fecha a la que vamos a regresar saldrá la respuesta.
+					</p>
+					<canvas id="back" class="none"></canvas>
+				</div>
+				<!--Prueba 6-->
+				<div id="p6" class="none">
+					<p>
+						Otro salto de fotograma y nos metemos en un mundo programado por las maquinas. ¿Podréis acabar con el agente Smith y sus reproducciones para que podamos ver el código? Las reglas dicen que se ataque por turnos.
+					</p>
+					<canvas id="mat1" class="none p6 p6a"></canvas>
+					<canvas id="mat1b" class="none p6b"></canvas>
+					<canvas id="mat2" class="none p6 p6a"></canvas>
+					<canvas id="mat2b" class="none p6b"></canvas>
+					<canvas id="mat3b" class="none p6 p6b"></canvas>
+					<canvas id="mat3" class="none p6a"></canvas>
+					<canvas id="mat4" class="none p6 p6a"></canvas>
+					<canvas id="mat4b" class="none p6b"></canvas>
+					<canvas id="mat5" class="none p6 p6a"></canvas>
+					<canvas id="mat5b" class="none p6b"></canvas>
+					<input type="hidden" id="ctrlm">
+				</div>
+				<!-- Prueba 7-->
+				<div id="p7" class="none">
+					<p>
+						Nos hemos encontrado con una pandilla que están buscando otro tesoro, el de un famoso pirata. ¿Podremos seguirles el ritmo para avanzar?
+					</p>
+					<canvas id="goonies" class="none"></canvas>
+					<input type="hidden" id="ctrlg" value="0">
+				</div>
+				<!--Prueba 8-->
+				<div id="p8" class="none pr">
+					<div id="starfondo">
+						<div id="starcont">
+							<p id="star">
+								La Fuerza nos lleva ahora a una galaxia muy, muy lejana. 20th Century Fox nos dio la bienvenida a un universo lleno de aventuras, héroes y villanos. Durante años, la trilogía original nos hizo soñar con la lucha contra el Imperio y la salvación de la galaxia. Pero llegando precisamente al fin de ese siglo XX, algo cambió. De repente, nos encontramos con un lío temporal que ahora amenaza la boda. Necesitamos viajar desde que nació la saga por los episodios del siglo pasado para encontrar la solución... Que la Fuerza os acompañe.
+							</p>
+						</div>
+					</div>
+					<p id="candado" class="none">
+						Parece que la clave 4561 es correcta, pero algo no está bien...
+					</p>
+				</div>
+				<!-- final-->
+				<div id="p9" class="none pr">					
+					<canvas id="textofinal1" class="p9a"></canvas>
+					<canvas id="camara" class="p9a"></canvas>
+					<video id="video" class="p9a" autoplay playsinline></video>
+					<canvas id="cuenta" class="p9a"></canvas>
+				</div>
+				<div id="p10" class="none pr">
+					<canvas id="game"></canvas>
+				</div>
+			</div>
+			<div id="respuesta" class="flex">
+				<div class="res">
+					<input type="text" id="resp">
+					<button id="pista">?</button>
+				</div>
+				<p id="wrong" class="res"> *Respuesta incorrecta*</p>
+				<button id="verificar" class="res">Verificar</button>
+				<div id="dfoto" class='none'>
+					<button id="tfoto" class="fot1">Tomar foto</button>
+					<button id="ofoto" class="fot1">Omitir</button>
+					<button id="rfoto" class="none fot2">Repetir foto</button>
+					<button id="gfoto" class="none fot2">Guardar recuerdo</button>
+				</div>
+			</div>
+			<div id="con" class="none">					
+				<button id="boton0" disabled>Cargando...</button>
+				<p id="advert">*Se recomienda el uso de dispositivos android para una mejor experiencia</p>
+			</div>
+		</div>
+		<div id="load" class="prin"></div>
+		<script type="text/javascript" src="js/jquery-3.6.3.min.js"></script>
+		<script type="text/javascript" src="js/jsini.js"></script>
+	</body>
+</html>

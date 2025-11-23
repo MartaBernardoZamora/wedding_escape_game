@@ -1,0 +1,192 @@
+@font-face {
+	font-family:"opsanscon";
+	src:url("fonts/opsanscon/opsanscon.eot?") format("eot"),
+		url("fonts/opsanscon/opsanscon.woff") format("woff"),
+		url("fonts/opsanscon/opsanscon.ttf") format("truetype"),
+		url("fonts/opsanscon/opsanscon.svg#opsanscon") format("svg");
+		font-weight:normal;
+		font-style:normal;
+}
+@font-face {
+	font-family:"opsans";
+	src:url("fonts/opsans/opsans.eot?") format("eot"),
+		url("fonts/opsans/opsans.woff") format("woff"),
+		url("fonts/opsans/opsans.ttf") format("truetype"),
+		url("opsans.svg#opsans") format("svg");
+		font-weight:normal;
+		font-style:normal;
+}
+@font-face {
+	font-family:"liber";
+	src:url("fonts/liber/liber.eot?") format("eot"),
+		url("fonts/liber/liber.woff") format("woff"),
+		url("fonts/liber/liber.ttf") format("truetype"),
+		url("liber.svg#liber") format("svg");
+		font-weight:normal;
+		font-style:normal;
+}
+@font-face {
+	font-family:"daedra";
+	src:url("fonts/daedra/daedra.eot?") format("eot"),
+		url("fonts/daedra/daedra.woff") format("woff"),
+		url("fonts/daedra/daedra.ttf") format("truetype"),
+		url("daedra.svg#daedra") format("svg");
+		font-weight:normal;
+		font-style:normal;
+}
+body{
+	margin: 0;
+}
+.none{
+	display: none;
+}
+.prin{
+	width: 100vw;
+	height: 100svh;
+}
+.flex{
+	position: absolute;
+	display: flex;
+	width: 100vw;
+    flex-wrap: wrap;
+    align-content: center;
+	align-items: center;
+	justify-content: center;
+	margin: 0;
+	overflow: hidden;
+	top: 0;
+	left: 0;
+}
+#load{
+	background-color: white;
+}
+#horizontal{
+	background-color: white;
+}
+.fondoindex{
+	opacity: 0.5;
+	object-fit: cover;
+	height: 100svh;
+	width: 100vw;
+}
+#advert{
+	font-size: 2vw;
+    background-color: #0000005c;
+    width: auto;
+}
+#respuesta, #con{
+	align-content: center;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+}
+#crono{
+	position: absolute;
+	display: flex;
+	align-content: flex-start;
+	justify-content: flex-end;
+}
+#cronometro{
+    font-size: 5.5vw;
+    font-weight: bolder;
+	color: #bf360c;
+	font-family: liber;
+	background-color: #f0ffff;
+	margin:  0.5vh;
+}
+#wrong{
+	margin: 0;
+	font-weight: bolder;
+	color: #bf360c;
+	font-family: liber;
+	font-size: 2.5vw;
+	background-color: #f0ffff;
+	width: auto;
+	padding: 0;
+}
+.pr{
+	height: 100%;
+}
+button{
+	margin: 0.5vh;
+	font-size: 5vw;
+	font-family: opsanscon;
+	color: #f5f5f5;
+	background-color: #0c1b78;
+}
+input{	
+	margin: 0.5vh;	
+	font-size: 3vw;
+}
+p{
+	color: #ffff00;
+	font-family: opsanscon;
+	font-size: 4vw;
+	width: 90vw;
+	background-color: #000000;
+	text-align: justify;
+	padding: 1vw;
+	margin: 2vw 0 2vw 0;
+}
+.typew{
+	font-size: 3.8vw;
+    line-height: 4vw;
+	color: #94d136;
+    font-family: opsans;
+    margin-block-start: 0.5vh;
+    margin-block-end: 0.5vh;
+}
+.negro{
+	color: black;
+}
+canvas{
+	margin-bottom: 0.5vh;
+}
+video{
+	object-fit: cover;
+	position: absolute;
+}
+#cuenta{
+	position: absolute;
+}
+#textofinal1{
+	width: 95vW;
+	margin-top: 0.5vh;
+    padding-top: 1vh;
+}
+#starfondo{
+	background-color: black;
+	width: 98vw;
+	color:black;
+}
+.starcontanimation{
+    width: 98vw;
+    height: 100%;
+    margin-left: 1vw;
+    text-align: justify;
+    overflow: hidden;     
+	transform-origin: 70% 100%;
+    transform: perspective(50vw) rotateX(10deg); 
+    animation: recto 8s linear normal forwards; 
+}
+.staranimation{
+	height: 100%;
+	animation: scroll 8s linear normal forwards ;  
+	width: 94%;
+	margin-left: 1vw;
+} 
+@keyframes scroll{  
+	0%{ margin-top: 60%; }  
+	100%{ margin-top: 0; }  
+}
+@keyframes recto{
+	0%{
+    	transform: perspective(50vw) rotateX(10deg);
+	}
+	96%{
+    	transform: perspective(50vw) rotateX(10deg);
+	}
+	100%{
+		transform: rotateX(0);
+	}
+}
